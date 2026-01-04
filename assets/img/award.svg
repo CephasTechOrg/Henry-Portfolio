@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img"
+    aria-label="Award badge">
+    <title>Award badge</title>
+    <circle cx="80" cy="64" r="44" fill="#f5c24b" />
+    <circle cx="80" cy="64" r="38" fill="#f8d77b" />
+    <path d="M80 38l6.5 13.2 14.6 2.1-10.5 10.2 2.5 14.5L80 70.7 66.9 78l2.5-14.5L58.9 53.3l14.6-2.1z"
+        fill="#d28a00" />
+    <path d="M56 104l-8 36 32-16 32 16-8-36" fill="#d6533d" />
+    <path d="M56 104l24 12 24-12 6 28-30-15-30 15z" fill="#e17055" />
+</svg>
